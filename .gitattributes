@@ -11,3 +11,5 @@
 *.bisign binary
 *.pbo binary
 *.zip binary
+
+.githooks/pre-commit text eol=lf
